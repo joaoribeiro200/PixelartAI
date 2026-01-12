@@ -1,0 +1,165 @@
+{
+    "app": {
+        "name": "PixelArt AI",
+        "version": "1.0.0"
+    },
+    "conversion": {
+        "default_provider": "gemini",
+        "prompt": "A hyper-detailed high-resolution pixel art mosaic based on this image, maintaining the full original scale. The image must be composed exclusively of solid, 100% opaque pixels with absolutely no alpha transparency or anti-aliasing at edges. The result should be extremely clean with minimal noise, prioritizing strong, clearly defined lines and preserving the precise structural contours of the original subject. Shading is achieved through organized, orderly harmonious pixel placement rather than chaotic dithering. A dense, structured pixel tapestry with hard edges."
+    },
+    "upload": {
+        "max_file_size_mb": 10,
+        "allowed_extensions": [
+            "png",
+            "jpg",
+            "jpeg",
+            "webp"
+        ]
+    },
+    "providers": {
+        "gemini": {
+            "default_model": "gemini-2.5-flash-image",
+            "available_models": [
+                "gemini-2.5-flash-image",
+                "gemini-3-pro-image-preview"
+            ]
+        }
+    },
+    "palettes": {
+        "gameboy": {
+            "name": "Game Boy",
+            "colors": [
+                "#0f380f",
+                "#306230",
+                "#8bac0f",
+                "#9bbc0f"
+            ]
+        },
+        "nes": {
+            "name": "NES",
+            "colors": [
+                "#000000",
+                "#fcfcfc",
+                "#bcbcbc",
+                "#7c7c7c",
+                "#a4e4fc",
+                "#3cbcfc",
+                "#0078f8",
+                "#0000bc",
+                "#b8f8d8",
+                "#58d854",
+                "#00a800",
+                "#006800",
+                "#f8b800",
+                "#f87858",
+                "#f83800",
+                "#a81000",
+                "#d8b8f8",
+                "#9878f8",
+                "#6844fc",
+                "#4428bc"
+            ]
+        },
+        "pico8": {
+            "name": "PICO-8",
+            "colors": [
+                "#000000",
+                "#1d2b53",
+                "#7e2553",
+                "#008751",
+                "#ab5236",
+                "#5f574f",
+                "#c2c3c7",
+                "#fff1e8",
+                "#ff004d",
+                "#ffa300",
+                "#ffec27",
+                "#00e436",
+                "#29adff",
+                "#83769c",
+                "#ff77a8",
+                "#ffccaa"
+            ]
+        },
+        "grayscale": {
+            "name": "Grayscale",
+            "colors": [
+                "#000000",
+                "#222222",
+                "#444444",
+                "#666666",
+                "#888888",
+                "#aaaaaa",
+                "#cccccc",
+                "#eeeeee",
+                "#ffffff"
+            ]
+        },
+        "cga": {
+            "name": "CGA",
+            "colors": [
+                "#000000",
+                "#0000aa",
+                "#00aa00",
+                "#00aaaa",
+                "#aa0000",
+                "#aa00aa",
+                "#aa5500",
+                "#aaaaaa",
+                "#555555",
+                "#5555ff",
+                "#55ff55",
+                "#55ffff",
+                "#ff5555",
+                "#ff55ff",
+                "#ffff55",
+                "#ffffff"
+            ]
+        },
+        "pastel": {
+            "name": "Pastel",
+            "colors": [
+                "#f8b4d9",
+                "#b4d9f8",
+                "#d9f8b4",
+                "#f8d9b4",
+                "#d9b4f8",
+                "#b4f8d9",
+                "#f8f8b4",
+                "#b4f8f8",
+                "#ffffff",
+                "#2d2d2d"
+            ]
+        },
+        "autumn": {
+            "name": "Autumn",
+            "colors": [
+                "#2d1b00",
+                "#5c3d2e",
+                "#8b4513",
+                "#cd853f",
+                "#daa520",
+                "#b8860b",
+                "#ff8c00",
+                "#ff6347",
+                "#8b0000",
+                "#228b22"
+            ]
+        },
+        "cyberpunk": {
+            "name": "Cyberpunk",
+            "colors": [
+                "#0d0221",
+                "#1a1a2e",
+                "#16213e",
+                "#0f3460",
+                "#e94560",
+                "#ff2e63",
+                "#08d9d6",
+                "#00fff5",
+                "#ff00ff",
+                "#f5f5f5"
+            ]
+        }
+    }
+}
